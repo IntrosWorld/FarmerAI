@@ -1,0 +1,82 @@
+╔════════════════════════════════════════════════════════════════╗
+║           🚀 QUICK EMULATOR START - 3 STEPS                    ║
+╚════════════════════════════════════════════════════════════════╝
+
+┌─ STEP 1: Setup (One Time Only) ─────────────────────────────┐
+│                                                               │
+│  1. Install Android Studio                                   │
+│     → Download: https://developer.android.com/studio         │
+│                                                               │
+│  2. Create Emulator                                          │
+│     → Open Android Studio                                    │
+│     → Tools → Device Manager                                 │
+│     → Click "Create Device"                                  │
+│     → Choose "Pixel 6"                                       │
+│     → Download "API 33 (Android 13)"                         │
+│     → Click Finish                                           │
+│                                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌─ STEP 2: Start Emulator ────────────────────────────────────┐
+│                                                               │
+│  Method A: Via Android Studio                                │
+│     → Open Device Manager                                    │
+│     → Click ▶️ (Play button) next to your emulator          │
+│                                                               │
+│  Method B: Via Command                                       │
+│     → emulator -avd Pixel_6_API_33                          │
+│                                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌─ STEP 3: Run the App ───────────────────────────────────────┐
+│                                                               │
+│  cd farmer_ai_app                                            │
+│  flutter run                                                 │
+│                                                               │
+│  OR double-click: run_emulator.bat                           │
+│                                                               │
+└───────────────────────────────────────────────────────────────┘
+
+╔════════════════════════════════════════════════════════════════╗
+║  THAT'S IT! App will launch on emulator in ~10 seconds       ║
+╚════════════════════════════════════════════════════════════════╝
+
+┌─ What to Expect ────────────────────────────────────────────┐
+│                                                               │
+│  ✅ App opens                                                 │
+│  ✅ Shows welcome message                                     │
+│  ✅ Type a farming question                                   │
+│  ✅ First response: 5-10 seconds (loading model)             │
+│  ✅ Next responses: 3-8 seconds                              │
+│                                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌─ Troubleshooting ───────────────────────────────────────────┐
+│                                                               │
+│  ❌ "No devices found"                                        │
+│     → Make sure emulator is running                          │
+│     → Run: flutter devices                                   │
+│                                                               │
+│  ❌ Emulator is slow                                          │
+│     → Give it 2GB+ RAM in settings                           │
+│     → Use x86_64 image (not ARM)                             │
+│                                                               │
+│  ❌ App crashes                                               │
+│     → Run: flutter clean && flutter pub get                  │
+│     → Try again: flutter run                                 │
+│                                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌─ Commands Cheat Sheet ──────────────────────────────────────┐
+│                                                               │
+│  flutter devices          # List all devices                 │
+│  flutter run             # Run on emulator                   │
+│  flutter run --release   # Run optimized version             │
+│  emulator -list-avds     # List emulators                    │
+│  adb devices             # Check emulator status             │
+│                                                               │
+└───────────────────────────────────────────────────────────────┘
+
+For detailed guide, see: EMULATOR_GUIDE.md
+
+Good luck! 🌾
